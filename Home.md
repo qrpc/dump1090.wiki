@@ -2,11 +2,18 @@
 ## Project Notes
 ### Database
 
-the sqlite3 database at icao/icao.db contains over 300k aircraft.  This version of dump1090 uses that database to look up the tail number and type of aircraft.
+The sqlite3 database at icao/icao.db contains over 300k aircraft.  This version of dump1090 uses that database to look up the tail number and type of aircraft.
+
+Todo: Make the location of the database more flexible & expand the database.
 
 ### Logging
 
-In interactive mode, this version writes data to test_log.csv once an aircraft is dropped from the display. 
+In interactive mode, this version writes data to test_log.csv once an aircraft is dropped from the display.
+
+Todo:  Include command line options to select logging
+
+
+
 
 
 
