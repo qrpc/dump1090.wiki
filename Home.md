@@ -8,7 +8,7 @@ Todo: Make the location of the database more flexible & expand the database.
 
 ### Logging
 
-In interactive mode, this version writes data to test_log.csv once an aircraft is dropped from the display.
+In interactive mode, with --log _filename_ selected, this version writes data to the given file once an aircraft is dropped from its internal array.
 
 Todo:  Include command line options to select logging
 
