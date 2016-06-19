@@ -10,8 +10,6 @@ Todo: Make the location of the database more flexible & expand the database.
 
 In interactive mode, with --log _filename_ selected, this version writes data to the given file once an aircraft is dropped from its internal array.
 
-Todo:  Include command line options to select logging
-
 
 
 
